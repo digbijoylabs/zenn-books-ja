@@ -1,0 +1,10 @@
+title: "AIエージェント決済冪等性＆金融プロトコル実戦ガイド"
+summary: "HTTP 500でAIエージェントが二重送金する実測データ（Double-Charge Bench v1.1: 12/12→0/12）、ハーネス層の冪等性契約、ISO 8583 / COBOL COMP-3デバッグ手法、MITオープンソース検証ツールを解説する実践ハンドブック。"
+topics: ["ai", "llm", "architecture", "fintech", "payments"]
+published: true
+price: 0
+chapters:
+  - 01-http500-double-charge
+  - 02-idempotency-contract
+  - 03-iso8583-comp3
+  - 04-open-tools
